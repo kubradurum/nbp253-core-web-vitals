@@ -64,7 +64,7 @@ Deney: `nmyo-scaled.jpg` dosyası (4,69 MB) Squoosh ile 481 kB'lık WebP ile de�
 ## Bağlantılar
 
 - Teknik rapor (PDF): https://github.com/kubradurum/nbp253-core-web-vitals/blob/main/NBP253_Teknik_Rapor.pdf.pdf
-- Demo videosu:
+- Demo videosu:https://drive.google.com/file/d/11CGXMmvbBqfGkb_f1u3qVKJ3ZMmvxoIg/view?usp=sharing
 
 ## Yapay zekâ kullanımı
 
